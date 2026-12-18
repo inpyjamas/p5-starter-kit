@@ -13,7 +13,7 @@
 		"@astrojs/netlify": "^6.6.4",
 		"astro": "^5.18.0",
 		"jszip": "^3.10.1",
-		"tar": "^7.5.11",
+		"tar": "^8.0.0",
 		"typescript": "^5.9.3"
 	},
 	"devDependencies": {
